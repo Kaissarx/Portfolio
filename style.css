@@ -1,0 +1,174 @@
+/* Basics */
+html{
+  scroll-behavior: smooth;
+}
+
+*{
+  margin: 0px;
+  padding: 0px;
+  
+}
+
+:root{
+  --primcolor:#0097a7;
+  --sendprimcolor:#00bcd4;
+  --thirdprimcolor:#2aa2af;
+  --font-body: 'Roboto', sans-serif;
+  --font-heading: 'Source Sans 3', sans-serif;
+  --font-code: 'Source Code Pro', monospace;
+}
+
+body{
+  font-family: var(--font-body);
+}
+h1,h2,h3,h4,h5{
+  font-family: var(--font-heading);
+}
+
+
+/* Header nav */
+.bg-nav{
+  background-color:rgba(0, 0, 0, 0.116) ;
+}
+
+nav a{
+  font-size: 1.2rem !important;
+  transition: all 0.3s ease !important;
+  padding-left: 20px !important;
+  color: white !important;
+}
+
+nav a:hover{
+  color: #00bcd4 !important;
+  transform: scale(1.1);
+}
+
+/* ----------------------Home------------------- */
+.home{
+  background-image: url("../imges/background.png");
+  height: 100vh;
+  background-position: center,center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+.homeLayer{
+  background-color: rgba(74, 91, 104, 0.25);
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+}
+
+.homeContent{
+  color: white;
+  text-align: center;
+}
+.homeContent h1{
+  font-size: 4rem;
+font-weight: 300;
+color: rgb(17, 253, 253);
+}
+
+.homeContent p{
+  font-size: 1.5rem;
+  font-weight: 400;
+}
+
+
+
+
+/* --------------------About------------------- */
+.aboutImg{
+  width: 170px;      
+  height: 170px;     
+  object-fit: cover;
+  object-position: center;
+  border-radius: 50%; 
+}
+
+.aboutContent h2 {
+  color: #222;
+  font-weight: 400;
+}
+
+.aboutContent h2::before{
+  content: "|";
+  font-size: 2.5rem;
+  font-weight: 900;
+  padding-right: 2px;
+  margin: auto;
+  color: var(--sendprimcolor);
+}
+
+.skill-item p{
+  font-weight: 400;
+  margin: 0;
+}
+
+.about-Data p{
+  font-size: 1.2rem;
+}
+
+.skills{
+  margin-top: 20px;
+}
+
+
+/* -----------Projects // Cards ------------------ */
+.projects{
+  padding: 50px 0px;
+}
+.projects h2{
+  text-align: center;
+  margin-bottom: 50px;
+    color: #222;
+  font-weight: 400;
+}
+.card{
+  text-align: center;
+  height: 520px;
+  max-height: 700px;
+  position: relative;
+  max-width: 400px;
+  margin: auto;
+
+
+}
+.card h5{
+  font-weight: 400;
+  font-size: 2rem;
+}
+
+.card p{
+  font-weight: 300;
+  font-size: 1.1rem;
+}
+
+.card a{
+  font-weight: 400;
+  letter-spacing: 8px;
+  font-size: 1rem;
+}
+.card .btn{
+  position: absolute;
+  bottom: 4%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80%;
+}
+
+.card img{
+  transition: all 2s ease;
+  height: 200px;
+  object-fit: cover;
+  
+
+}
+.card:hover img{
+  transform: scale(1.5,1.5);
+}
+.cardImg{
+  overflow: hidden;
+}
